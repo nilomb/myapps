@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Indice delle pagine pubblicate su nilomb.github.io">
+  <meta name="theme-color" content="#1b3a4b">
+  <title>Indice delle pagine</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip" href="#elenco">Vai all’elenco</a>
+
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">nilomb.github.io</p>
+      <h1>Indice delle pagine</h1>
+      <p class="lead">Apri le app e le guide pubblicate. L’elenco si aggiorna da GitHub quando compare una nuova pagina pubblica.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="toolbar" aria-label="Ricerca e filtri">
+      <label class="search">
+        <span class="sr-only">Cerca una pagina</span>
+        <input id="q" type="search" placeholder="Cerca una pagina…" autocomplete="off" enterkeyhint="search">
+      </label>
+
+      <div class="filters" id="filters" role="group" aria-label="Filtra per tipo">
+        <button type="button" class="chip is-active" data-filter="tutte" aria-pressed="true">Tutte</button>
+        <button type="button" class="chip" data-filter="giochi" aria-pressed="false">Giochi</button>
+        <button type="button" class="chip" data-filter="guide" aria-pressed="false">Guide</button>
+        <button type="button" class="chip" data-filter="altro" aria-pressed="false" hidden>Altro</button>
+      </div>
+    </section>
+
+    <p class="status" id="status" role="status">Caricamento delle pagine…</p>
+
+    <section id="elenco" class="grid" aria-live="polite"></section>
+
+    <p class="empty" id="empty" hidden>Nessuna pagina corrisponde alla ricerca.</p>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Le pagine escluse restano raggiungibili dal loro indirizzo, ma non compaiono in questo indice.</p>
+  </footer>
+
+  <noscript>
+    <div class="wrap noscript">
+      <p>JavaScript è disattivato. Ecco l’elenco di riserva:</p>
+      <ul>
+        <li><a href="https://nilomb.github.io/puerto-rico-2014/">Puerto Rico</a></li>
+        <li><a href="https://nilomb.github.io/flip7/">Flip 7</a></li>
+        <li><a href="https://nilomb.github.io/corinth/">Corinth</a></li>
+        <li><a href="https://nilomb.github.io/Decrypto-multiplayer-main/">Decrypto multiplayer</a></li>
+        <li><a href="https://nilomb.github.io/decrypto-italiano/">Decrypto italiano</a></li>
+        <li><a href="https://nilomb.github.io/wavelita/">Wavelita</a></li>
+      </ul>
+    </div>
+  </noscript>
+
+  <script src="app.js"></script>
+</body>
+</html>
